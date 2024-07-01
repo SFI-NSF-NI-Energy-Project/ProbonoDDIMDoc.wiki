@@ -6,7 +6,6 @@ Two issues are addressed with these fixes:
 1. **Association of KPI with neighbourhoods**: previously KPI were associated with buildings. The /porto/kpi/ call has been split into /porto/buildingkpi/ to handle KPIs associated with buildings and /porto/neighbourhoodkpi/ to manage KPI associated with buildings. 
 2. **Reporting for Neighbourhood KPI**: the GET /porto/report/neighbourhoods/\<ID\>/\<STARTTIME\>/\<ENDTIME\>/ call retrieves KPI associated with a particular neighbourhood. 
 
-
 ## To Do:
 1. Testing was conducted locally on Influx with data over several months. The queries operated by aggregating using mean. This query should be confirmed and Probono Influx testing should replicate this test once data is provided (currently about 1 month of data present).  
 2. Add a more generic /porto/kpi/ call to allow association of KPI with any entity on the graph as required. This would also include a  
