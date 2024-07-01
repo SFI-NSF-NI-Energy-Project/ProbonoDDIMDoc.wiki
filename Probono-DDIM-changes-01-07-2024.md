@@ -4,7 +4,7 @@ More details of specific calls available at:
 
 Two issues are addressed with these fixes:
 1. **Association of KPI with neighbourhoods**: previously KPI were associated with buildings. The /porto/kpi/ call has been split into /porto/buildingkpi/ to handle KPIs associated with buildings and /porto/neighbourhoodkpi/ to manage KPI associated with buildings. 
-2. **Reporting for Neighbourhood KPI**: the GET /porto/report/neighbourhoods/<ID>/<STARTTIME>/<ENDTIME>/ call retrieves KPI associated with a particular neighbourhood. 
+2. **Reporting for Neighbourhood KPI**: the GET /porto/report/neighbourhoods/\<ID\>/\<STARTTIME\>/\<ENDTIME\>/ call retrieves KPI associated with a particular neighbourhood. 
 
 
 ## To Do:
