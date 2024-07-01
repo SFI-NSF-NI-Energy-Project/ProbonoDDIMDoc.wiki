@@ -1,6 +1,6 @@
 # Probono DDIM changes 01/07/2024
 
-More details of specific calls available at: 
+More details of specific calls available at: [API Documentation](https://sfi-nsf-ni-energy-project.github.io/ProbonoDDIMDoc/#/)
 
 Two issues are addressed with these fixes:
 1. **Association of KPI with neighbourhoods**: previously KPI were associated with buildings. The /porto/kpi/ call has been split into /porto/buildingkpi/ to handle KPIs associated with buildings and /porto/neighbourhoodkpi/ to manage KPI associated with buildings. 
